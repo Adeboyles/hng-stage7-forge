@@ -49,6 +49,8 @@ except (
         ResolutionConflictError,
     )
     from storage import (
+import utils.transport
+import utils.session
         ArtifactStorage,
         BlobNotFoundError,
         ChecksumMismatchError,
